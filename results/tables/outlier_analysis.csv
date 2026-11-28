@@ -1,0 +1,11 @@
+Feature,Lower Bound,Upper Bound,Outlier Count,Outlier Percentage
+Administrative,-6.0,10.0,404,3.28
+Administrative_Duration,-139.88437499999998,233.14062499999997,1172,9.51
+Informational,0.0,0.0,2631,21.34
+Informational_Duration,0.0,0.0,2405,19.51
+ProductRelated,-39.5,84.5,987,8.0
+ProductRelated_Duration,-1735.8920702500002,3384.1867837500004,961,7.79
+BounceRates,-0.025218837749999997,0.04203139624999999,1551,12.58
+ExitRates,-0.039285715000000006,0.103571429,1099,8.91
+PageValues,0.0,0.0,2730,22.14
+SpecialDay,0.0,0.0,1251,10.15

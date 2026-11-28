@@ -1,0 +1,10 @@
+Metric,Value
+Total Records,12330.0
+Total Columns,18.0
+Input Features,17.0
+Numerical Features,10.0
+Categorical Features,7.0
+Target Classes,2.0
+Missing Values,0.0
+Duplicate Records,125.0
+Imbalance Ratio,5.46

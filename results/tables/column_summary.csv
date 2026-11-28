@@ -1,0 +1,19 @@
+,Data Type,Non-Null Count,Missing Values,Unique Values
+Administrative,int64,12330,0,27
+Administrative_Duration,float64,12330,0,3335
+Informational,int64,12330,0,17
+Informational_Duration,float64,12330,0,1258
+ProductRelated,int64,12330,0,311
+ProductRelated_Duration,float64,12330,0,9551
+BounceRates,float64,12330,0,1872
+ExitRates,float64,12330,0,4777
+PageValues,float64,12330,0,2704
+SpecialDay,float64,12330,0,6
+Month,str,12330,0,10
+OperatingSystems,int64,12330,0,8
+Browser,int64,12330,0,13
+Region,int64,12330,0,9
+TrafficType,int64,12330,0,20
+VisitorType,str,12330,0,3
+Weekend,bool,12330,0,2
+Revenue,bool,12330,0,2
