@@ -1,0 +1,12 @@
+Metric,Value
+Original Records,12330
+Preserved Records,12330
+Excluded Features,PageValues
+Original Input Features,17
+Selected Input Features,16
+Numerical Features,9
+Categorical Features,7
+Transformed Features,74
+Training Records,9864
+Testing Records,2466
+Missing Values After Preprocessing,0
