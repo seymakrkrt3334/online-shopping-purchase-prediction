@@ -1,0 +1,6 @@
+Model,True Negative,False Positive,False Negative,True Positive
+Dummy Classifier,2085,0,381,0
+Logistic Regression,2078,7,374,7
+Decision Tree,1802,283,258,123
+KNN,1989,96,334,47
+Random Forest,2057,28,349,32
