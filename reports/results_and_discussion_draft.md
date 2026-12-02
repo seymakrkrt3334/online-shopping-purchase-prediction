@@ -28,8 +28,8 @@ The shortest recorded total runtime was 7.17 seconds (Dummy Classifier). Runtime
 
 ## Limitations and future work
 
-The results are initial baseline experiments on an imbalanced dataset. PageValues was excluded as a precaution against possible leakage; its exclusion does not prove that leakage exists. The timing and availability of features at prediction time require further verification. The observed class-performance differences do not establish a causal effect of imbalance. Five-fold standard deviations are descriptive, not confidence intervals. No hyperparameter tuning, missing-attribute robustness or probability calibration claims are made here. Future model selection and tuning should use training-only validation; previously inspected test results must not guide parameter choices. A fresh evaluation set or a prespecified nested validation protocol should be considered for final comparisons.
+These are initial baseline experiments on an imbalanced dataset. PageValues is left out as a safeguard against any possibility of data leakage; leaving out PageValues does not necessarily mean that there is any leakage. The availability and timing of attributes during predictions need to be verified. The presence of differences in class performance does not mean that there is a causative effect of imbalances. Five fold standard deviations are descriptive and not confidence intervals. Hyperparameter tuning, missing attribute robustness, or probability calibration statements have not been made. Future experiments with model selection and tuning need to employ training only validation; prior testing results cannot dictate parameter values.
 
 ## Conclusion
 
-The selected baseline was Decision Tree based on CV F1-score. The findings establish a reference for later controlled experiments, including class imbalance handling, missing attributes, feature importance and prediction reliability.
+Baseline chosen was Decision Tree using CV F1-Score. Results obtained will serve as benchmarking for future controlled experiments, such as dealing with class imbalance, missing attributes, feature selection and prediction accuracy.
