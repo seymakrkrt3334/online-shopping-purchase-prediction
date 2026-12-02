@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-This project is developed for the Data Mining course.
+This project was created for the Data Mining course.
 
-The objective is to predict whether an online shopping session
-results in a purchase and investigate the impact of incomplete
-session information on classification performance.
+The task is to predict if the online shopping session
+ends up in a purchase and analyze the effect of missing
+data in the session on the prediction accuracy.
 
 ## Dataset
 
@@ -30,7 +30,7 @@ https://archive.ics.uci.edu/dataset/468
 - Feature Importance Analysis
 - Prediction Reliability Analysis
 
-## Technologies
+## Technologies Used:
 
 - Python 3.11
 - Jupyter Notebook
