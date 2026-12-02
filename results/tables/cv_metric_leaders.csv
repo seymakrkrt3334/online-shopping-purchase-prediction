@@ -1,0 +1,8 @@
+Metric,CV Leader(s),Score
+Accuracy,Random Forest,0.8471206624111097
+Balanced Accuracy,Decision Tree,0.5853774266364085
+Precision,Random Forest,0.5460017825719314
+Recall,Decision Tree,0.3044958748526733
+F1-score,Decision Tree,0.29853807321695863
+ROC-AUC,Random Forest,0.761998981732182
+Average Precision,Random Forest,0.35701320353187516
