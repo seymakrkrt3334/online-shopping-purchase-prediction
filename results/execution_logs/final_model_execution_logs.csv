@@ -1,0 +1,9 @@
+Model,Variant,Runtime_Seconds
+Dummy,Baseline,0.9874280999938492
+Decision Tree,Baseline,0.4079947000136599
+KNN,Baseline,0.516623300005449
+Random Forest,Baseline,1.6518014000030234
+Logistic Regression,Baseline,0.7574471000116318
+Decision Tree,Optimized,0.39955689999624155
+Random Forest,Optimized,3.139481700025499
+Logistic Regression,Optimized,0.6394575999875087
