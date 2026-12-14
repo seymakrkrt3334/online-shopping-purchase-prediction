@@ -1,0 +1,132 @@
+{
+    "experiment": "Hyperparameter Optimization",
+    "random_state": 42,
+    "cv_method": "StratifiedGroupKFold",
+    "cv_folds": 5,
+    "shuffle": true,
+    "selection_metric": "mean CV F1",
+    "test_data_used": false,
+    "sklearn_version": "1.9.1",
+    "parameter_grids": {
+        "Decision Tree": {
+            "classifier__max_depth": [
+                3,
+                5,
+                10,
+                null
+            ],
+            "classifier__min_samples_leaf": [
+                1,
+                5,
+                10
+            ],
+            "classifier__class_weight": [
+                null,
+                "balanced"
+            ]
+        },
+        "Random Forest": {
+            "classifier__n_estimators": [
+                100
+            ],
+            "classifier__max_depth": [
+                5,
+                10,
+                null
+            ],
+            "classifier__min_samples_leaf": [
+                1,
+                5
+            ],
+            "classifier__class_weight": [
+                null,
+                "balanced"
+            ]
+        },
+        "Logistic Regression": {
+            "classifier__C": [
+                0.01,
+                0.1,
+                1,
+                10
+            ],
+            "classifier__class_weight": [
+                null,
+                "balanced"
+            ]
+        }
+    },
+    "random_forest_n_iter": 6,
+    "best_parameters": {
+        "Decision Tree": {
+            "classifier__class_weight": "balanced",
+            "classifier__max_depth": 5,
+            "classifier__min_samples_leaf": 10
+        },
+        "Random Forest": {
+            "classifier__n_estimators": 100,
+            "classifier__min_samples_leaf": 5,
+            "classifier__max_depth": 10,
+            "classifier__class_weight": "balanced"
+        },
+        "Logistic Regression": {
+            "classifier__C": 1,
+            "classifier__class_weight": "balanced"
+        }
+    },
+    "model_parameters": {
+        "Decision Tree": {
+            "ccp_alpha": 0.0,
+            "class_weight": null,
+            "criterion": "gini",
+            "max_depth": null,
+            "max_features": null,
+            "max_leaf_nodes": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 1,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "random_state": 42,
+            "splitter": "best"
+        },
+        "Random Forest": {
+            "bootstrap": true,
+            "ccp_alpha": 0.0,
+            "class_weight": null,
+            "criterion": "gini",
+            "max_depth": null,
+            "max_features": "sqrt",
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 1,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 100,
+            "n_jobs": 1,
+            "oob_score": false,
+            "random_state": 42,
+            "verbose": 0,
+            "warm_start": false
+        },
+        "Logistic Regression": {
+            "C": 1.0,
+            "class_weight": null,
+            "dual": false,
+            "fit_intercept": true,
+            "intercept_scaling": 1,
+            "l1_ratio": 0.0,
+            "max_iter": 2000,
+            "n_jobs": null,
+            "penalty": "deprecated",
+            "random_state": 42,
+            "solver": "lbfgs",
+            "tol": 0.0001,
+            "verbose": 0,
+            "warm_start": false
+        }
+    },
+    "limitation": "Selected candidate predictions reuse development folds; not independent evaluation."
+}

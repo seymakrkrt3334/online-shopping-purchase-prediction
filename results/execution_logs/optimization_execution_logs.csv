@@ -1,0 +1,19 @@
+Model,Stage,Runtime_Seconds,Fold
+Decision Tree,Search,47.16519709999557,
+Random Forest,Search,78.95591440002318,
+Logistic Regression,Search,19.326980899990303,
+Decision Tree,Selected candidate refit,0.4462649999768473,1.0
+Decision Tree,Selected candidate refit,0.46398619998944923,2.0
+Decision Tree,Selected candidate refit,0.42323299997951835,3.0
+Decision Tree,Selected candidate refit,0.43304770000395365,4.0
+Decision Tree,Selected candidate refit,0.43746500002453104,5.0
+Random Forest,Selected candidate refit,2.3374850999971386,1.0
+Random Forest,Selected candidate refit,2.358787300006952,2.0
+Random Forest,Selected candidate refit,2.318264300003648,3.0
+Random Forest,Selected candidate refit,2.3859191000228748,4.0
+Random Forest,Selected candidate refit,2.2927096000057645,5.0
+Logistic Regression,Selected candidate refit,0.5136505000118632,1.0
+Logistic Regression,Selected candidate refit,0.4881302999856416,2.0
+Logistic Regression,Selected candidate refit,0.46395510001457296,3.0
+Logistic Regression,Selected candidate refit,0.46849670002120547,4.0
+Logistic Regression,Selected candidate refit,0.4742947000195272,5.0

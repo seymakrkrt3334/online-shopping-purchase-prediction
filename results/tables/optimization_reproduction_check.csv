@@ -1,0 +1,4 @@
+Model,Best_CV_F1_original,Best_Parameters_original,Best_CV_F1_reproduced,Best_Parameters_reproduced,F1_Difference,Parameters_Match
+Decision Tree,0.38067810755954884,"{'classifier__class_weight': 'balanced', 'classifier__max_depth': 5, 'classifier__min_samples_leaf': 10}",0.38067810755954884,"{'classifier__class_weight': 'balanced', 'classifier__max_depth': 5, 'classifier__min_samples_leaf': 10}",0.0,True
+Random Forest,0.41159674682188563,"{'classifier__n_estimators': 100, 'classifier__min_samples_leaf': 5, 'classifier__max_depth': 10, 'classifier__class_weight': 'balanced'}",0.41159674682188563,"{'classifier__n_estimators': 100, 'classifier__min_samples_leaf': 5, 'classifier__max_depth': 10, 'classifier__class_weight': 'balanced'}",0.0,True
+Logistic Regression,0.39392989209186113,"{'classifier__C': 1, 'classifier__class_weight': 'balanced'}",0.39392989209186113,"{'classifier__C': 1, 'classifier__class_weight': 'balanced'}",0.0,True
