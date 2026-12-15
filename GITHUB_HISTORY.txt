@@ -1,0 +1,478 @@
+commit 9d0f6c31d6b55f599428d4f2a657286d812707d4
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:39:53 +0300
+
+    Finalize feature importance and reliability discussions
+
+ notebooks/10_feature_importance.ipynb     | 221 +++++++++++++++++++++++++++++-
+ notebooks/11_prediction_reliability.ipynb |  10 +-
+ 2 files changed, 228 insertions(+), 3 deletions(-)
+
+commit e07fe31021ab9d5d942744b971a89b1ee1aacd64
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:34:58 +0300
+
+    Complete overall experimental results and discussion
+
+ notebooks/06_results_interpretation.ipynb | 38 +++++++++++++++++++++++--------
+ 1 file changed, 28 insertions(+), 10 deletions(-)
+
+commit 4d4784b04d712070205a84e9de8e1701b3657d7d
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:34:49 +0300
+
+    Complete overall experimental results and discussion
+
+ reports/results_and_discussion_draft.md | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit aaaa99fee88c1fec030409257298d9e873bea32a
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:31:45 +0300
+
+    Finalize experimental analysis and conclusion
+
+ notebooks/05_experimental_analysis.ipynb | 52 +++++++++++++++-----------------
+ 1 file changed, 25 insertions(+), 27 deletions(-)
+
+commit 44c2745075ab7e00b48b78691972858e2445b00f
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:29:18 +0300
+
+    Finalize model evaluation notebook
+
+ notebooks/04_model_evaluation.ipynb | 42 ++++++++++++++++---------------------
+ 1 file changed, 18 insertions(+), 24 deletions(-)
+
+commit fd8a17ba5377f6bfce7f9b562f9ac94a844f4e26
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:26:18 +0300
+
+    Finalize dataset exploration notebook
+
+ notebooks/01_dataset_exploration.ipynb | 114 ++++++++++++++++-----------------
+ 1 file changed, 54 insertions(+), 60 deletions(-)
+
+commit 43d707d5cfebf43a42fc83189509e49360f3383f
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:20:51 +0300
+
+    Complete baseline prediction records and reproducibility
+
+ notebooks/03_baseline_models.ipynb                 |   502 +-
+ results/configurations/baseline_config.json        |    80 +
+ results/execution_logs/baseline_execution_logs.csv |    26 +
+ results/predictions/baseline_cv_predictions.csv    | 49321 +++++++++++++++++++
+ results/tables/baseline_cv_fold_results.csv        |    26 +
+ results/tables/baseline_reproduced_results.csv     |     6 +
+ 6 files changed, 49956 insertions(+), 5 deletions(-)
+
+commit 4c858954354242be60e09d6118d045317fa48ccc
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:17:11 +0300
+
+    Document dataset partitions and cross-validation folds
+
+ notebooks/02_data_preprocessing.ipynb | 200 +++++++++++++++++++++++++++++++---
+ 1 file changed, 185 insertions(+), 15 deletions(-)
+
+commit bb04ac75a28391c5c011998945408642f67b804b
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:17:01 +0300
+
+    Document dataset partitions and cross-validation folds
+
+ results/tables/cv_fold_assignments.csv   |  9865 +++++++++++++++++++++++
+ results/tables/dataset_split_indices.csv | 12331 +++++++++++++++++++++++++++++
+ 2 files changed, 22196 insertions(+)
+
+commit 6d03df2ca1a084d461eaf407c071e25e40744c98
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:13:48 +0300
+
+    Complete final model comparison interpretation
+
+ notebooks/12_final_model_comparison.ipynb | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+commit 1584eacc95b7beabcaeb90dbd3ca0c452990c756
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 02:05:34 +0300
+
+    Complete feature importance interpretation and experimental logs
+
+ notebooks/10_feature_importance.ipynb              |    416 +-
+ .../feature_importance_execution_logs.csv          |      2 +
+ .../feature_masking_execution_logs.csv             |      2 +
+ .../feature_removal_execution_logs.csv             |      2 +
+ .../predictions/feature_masking_predictions.csv    | 118369 ++++++++++++++++++
+ 5 files changed, 118780 insertions(+), 11 deletions(-)
+
+commit 78bcb0c4deb01e05a49ba1e16057e7464bf8b5f2
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 01:48:34 +0300
+
+    Add reproduced optimization summary
+
+ results/tables/optimized_model_reproduced_results.csv | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 26f3dc01fd2137e44e5d58523d6e6be9e5232e02
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 01:46:24 +0300
+
+    Complete missing attributes analysis and execution logs
+
+ notebooks/09_missing_attributes.ipynb              | 417 ++++++++++++++++++++-
+ .../missing_attributes_execution_logs.csv          |   2 +
+ 2 files changed, 409 insertions(+), 10 deletions(-)
+
+commit fc32c2a21b4c34dd8f2a570ed8973e24b98bb50c
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 01:34:32 +0300
+
+    Complete hyperparameter optimization reproducibility and prediction records
+
+ notebooks/08_hyperparameter_optimization.ipynb     |   573 +-
+ results/configurations/optimization_config.json    |   132 +
+ .../execution_logs/optimization_execution_logs.csv |    19 +
+ .../figures/optimization_reproduced_comparison.png |   Bin 0 -> 67388 bytes
+ results/predictions/optimization_predictions.csv   | 29593 +++++++++++++++++++
+ results/tables/decision_tree_search_reproduced.csv |    25 +
+ .../logistic_regression_search_reproduced.csv      |     9 +
+ results/tables/optimization_example_reproduced.csv |     5 +
+ results/tables/optimization_fold_results.csv       |    16 +
+ results/tables/optimization_reproduction_check.csv |     4 +
+ results/tables/random_forest_search_reproduced.csv |     7 +
+ 11 files changed, 30178 insertions(+), 205 deletions(-)
+
+commit 0c83f171167f95a77a54d818818be7e82748a638
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 01:25:27 +0300
+
+    Complete class imbalance experiments and reproducibility
+
+ notebooks/07_class_imbalance.ipynb                 |   598 +-
+ results/configurations/class_imbalance_config.json |    68 +
+ .../class_imbalance_execution_logs.csv             |    31 +
+ results/figures/class_imbalance_reproduced_f1.png  |   Bin 0 -> 105459 bytes
+ .../figures/class_imbalance_reproduced_recall.png  |   Bin 0 -> 107123 bytes
+ .../predictions/class_imbalance_predictions.csv    | 59185 +++++++++++++++++++
+ results/tables/class_imbalance_fold_results.csv    |    31 +
+ .../tables/class_imbalance_reproduced_results.csv  |     7 +
+ .../tables/class_imbalance_reproduction_check.csv  |     7 +
+ 9 files changed, 59881 insertions(+), 46 deletions(-)
+
+commit e5e567087ada6b626c069935d3fc85ca3c5751fe
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 01:03:21 +0300
+
+    Add final model comparison notebook
+
+ notebooks/12_final_model_comparison.ipynb | 1022 +++++++++++++++++++++++++++++
+ 1 file changed, 1022 insertions(+)
+
+commit 7e25543cb892b3e6234dfd85924ce041b724017e
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 01:01:42 +0300
+
+    Complete final model comparison and evaluation
+
+ results/configurations/final_model_config.json     |   156 +
+ .../execution_logs/final_model_execution_logs.csv  |     9 +
+ results/figures/final_comparison_accuracy.png      |   Bin 0 -> 113231 bytes
+ results/figures/final_comparison_ap.png            |   Bin 0 -> 105563 bytes
+ results/figures/final_comparison_f1.png            |   Bin 0 -> 103204 bytes
+ results/figures/final_comparison_precision.png     |   Bin 0 -> 110197 bytes
+ results/figures/final_comparison_recall.png        |   Bin 0 -> 108500 bytes
+ results/figures/final_comparison_roc_auc.png       |   Bin 0 -> 111807 bytes
+ results/figures/final_confusion_matrices.png       |   Bin 0 -> 438922 bytes
+ results/figures/final_pr_curves.png                |   Bin 0 -> 434457 bytes
+ results/figures/final_roc_curves.png               |   Bin 0 -> 410468 bytes
+ results/predictions/final_model_predictions.csv    | 27127 +++++++++++++++++++
+ results/tables/final_model_changes.csv             |     7 +
+ results/tables/final_model_results.csv             |    12 +
+ results/tables/final_pr_points.csv                 |  7430 +++++
+ results/tables/final_roc_points.csv                |  1865 ++
+ 16 files changed, 36606 insertions(+)
+
+commit f4d814a6fe2f05570a94835fe7e4a4e86d8f209e
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-14 15:35:21 +0300
+
+    Save prediction reliability notebook outputs
+
+ notebooks/11_prediction_reliability.ipynb | 689 +++++++++++++++++++++++++++++-
+ 1 file changed, 670 insertions(+), 19 deletions(-)
+
+commit e807cb4bbde387752b3f308f9077275aaa671c88
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-14 15:33:29 +0300
+
+    Add prediction reliability and threshold analysis
+
+ notebooks/11_prediction_reliability.ipynb      | 372 +++++++++++++++++++++++++
+ results/configurations/reliability_config.json | 105 +++++++
+ 2 files changed, 477 insertions(+)
+
+commit b2fb360f09431e4e12318451d213249db4e2f613
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-14 15:33:20 +0300
+
+    Add prediction reliability and threshold analysis
+
+ .../execution_logs/reliability_execution_logs.csv  |    16 +
+ results/figures/reliability_brier_score.png        |   Bin 0 -> 75983 bytes
+ results/figures/reliability_calibration_curve.png  |   Bin 0 -> 226649 bytes
+ .../reliability_confidence_decision_tree.png       |   Bin 0 -> 87467 bytes
+ .../reliability_confidence_logistic_regression.png |   Bin 0 -> 85043 bytes
+ .../reliability_confidence_random_forest.png       |   Bin 0 -> 80808 bytes
+ results/figures/reliability_log_loss.png           |   Bin 0 -> 81423 bytes
+ .../reliability_threshold_decision_tree.png        |   Bin 0 -> 193265 bytes
+ .../reliability_threshold_logistic_regression.png  |   Bin 0 -> 206368 bytes
+ .../reliability_threshold_random_forest.png        |   Bin 0 -> 215880 bytes
+ results/predictions/reliability_predictions.csv    | 29593 +++++++++++++++++++
+ results/tables/reliability_best_thresholds.csv     |     4 +
+ results/tables/reliability_calibration_results.csv |    29 +
+ results/tables/reliability_confidence_results.csv  |    16 +
+ results/tables/reliability_fold_results.csv        |    16 +
+ results/tables/reliability_results.csv             |     4 +
+ .../tables/reliability_threshold_fold_results.csv  |   136 +
+ results/tables/reliability_threshold_results.csv   |    28 +
+ 18 files changed, 29842 insertions(+)
+
+commit f9bd9467faed17edd66dafec5b34680a352840be
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-13 01:05:22 +0300
+
+    Complete feature importance and removal analysis
+
+ notebooks/10_feature_importance.ipynb              |   2339 +
+ .../configurations/feature_importance_config.json  |     85 +
+ .../feature_removal_retrained_config.json          |     69 +
+ .../figures/feature_importance_decision_tree.png   |    Bin 0 -> 162142 bytes
+ .../feature_importance_logistic_regression.png     |    Bin 0 -> 166939 bytes
+ .../figures/feature_importance_random_forest.png   |    Bin 0 -> 166079 bytes
+ results/figures/feature_removal_comparison.png     |    Bin 0 -> 130466 bytes
+ results/figures/feature_removal_decision_tree.png  |    Bin 0 -> 101834 bytes
+ .../feature_removal_logistic_regression.png        |    Bin 0 -> 95301 bytes
+ results/figures/feature_removal_random_forest.png  |    Bin 0 -> 104198 bytes
+ .../predictions/feature_removal_predictions.csv    | 118369 ++++++++++++++++++
+ results/tables/feature_importance_repeats.csv      |   1201 +
+ results/tables/feature_importance_results.csv      |     49 +
+ results/tables/feature_removal_fold_results.csv    |     61 +
+ results/tables/feature_removal_results.csv         |     13 +
+ results/tables/feature_removal_retrained_folds.csv |     61 +
+ .../tables/feature_removal_retrained_results.csv   |     13 +
+ 17 files changed, 122260 insertions(+)
+
+commit cdd6d0b1417555579a2f505e4695009186d65978
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-12 02:20:20 +0300
+
+    Add missing attribute robustness experiments and predictions
+
+ notebooks/09_missing_attributes.ipynb              |   2124 +
+ .../configurations/missing_attributes_config.json  |     71 +
+ results/figures/missing_attributes_f1.png          |    Bin 0 -> 115320 bytes
+ results/figures/missing_attributes_recall.png      |    Bin 0 -> 115530 bytes
+ results/figures/missing_attributes_roc_auc.png     |    Bin 0 -> 128754 bytes
+ .../predictions/missing_attributes_predictions.csv | 118369 ++++++++++++++++++
+ results/tables/missing_attributes_fold_results.csv |     61 +
+ results/tables/missing_attributes_results.csv      |     13 +
+ 8 files changed, 120638 insertions(+)
+
+commit 8efcd8f593c5c4e6993b1c537462002e65560984
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-11 23:54:05 +0300
+
+    Add hyperparameter optimization experiments and model comparisons
+
+ notebooks/08_hyperparameter_optimization.ipynb     | 447 +++++++++++++++++++++
+ results/figures/optimization_comparison.png        | Bin 0 -> 68891 bytes
+ results/tables/decision_tree_search_results.csv    |  25 ++
+ .../tables/logistic_regression_search_results.csv  |   9 +
+ results/tables/optimized_model_results.csv         |   4 +
+ results/tables/random_forest_search_results.csv    |   7 +
+ 6 files changed, 492 insertions(+)
+
+commit 1c353e99cb28536f1d9d6b5311fea4bdcd2d89b3
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-11 23:36:22 +0300
+
+    Add class imbalance experiments and comparison figures
+
+ notebooks/07_class_imbalance.ipynb                 | 148 +++++++++++++++++++++
+ results/figures/class_imbalance_f1_comparison.png  | Bin 0 -> 78353 bytes
+ .../figures/class_imbalance_recall_comparison.png  | Bin 0 -> 81969 bytes
+ results/tables/class_imbalance_results.csv         |   7 +
+ 4 files changed, 155 insertions(+)
+
+commit a73a5c504165601b0658e4b375bd02d9e1e6e765
+Author: Şeymanur Karakurt <152655675+seymakrkrt3334@users.noreply.github.com>
+Date:   2026-12-02 22:57:49 +0300
+
+    Update results_and_discussion_draft.md
+
+ reports/results_and_discussion_draft.md | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 4144e6b66b9f2bb785f5fbd894555b4dec02a2c5
+Author: Şeymanur Karakurt <152655675+seymakrkrt3334@users.noreply.github.com>
+Date:   2026-12-02 22:55:51 +0300
+
+    Update README.md
+
+ README.md | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 4ec5b7c19baf0626651b403d6552287d488ff10f
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-02 12:51:57 +0300
+
+    Complete results interpretation and scientific discussion
+
+ notebooks/06_results_interpretation.ipynb    | 1209 ++++++++++++++++++++++++++
+ reports/results_and_discussion_draft.md      |   35 +
+ results/tables/cv_metric_leaders.csv         |    8 +
+ results/tables/results_interpretation.csv    |    6 +
+ results/tables/test_error_interpretation.csv |    6 +
+ 5 files changed, 1264 insertions(+)
+
+commit 3ff15cd0b461d107a3477be81b05db91afe57a77
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-01 14:13:03 +0300
+
+    Update experimental analysis notebook
+
+ notebooks/05_experimental_analysis.ipynb | 2141 ++++++++++++++++++++++++++++--
+ 1 file changed, 2053 insertions(+), 88 deletions(-)
+
+commit 4170ccefb232882ae04cb96a2366920c24bed7ab
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-01 14:10:56 +0300
+
+    Complete experimental analysis and model comparison
+
+ notebooks/05_experimental_analysis.ipynb           | 622 +++++++++++++++++++++
+ .../figures/baseline_improvement_comparison.png    | Bin 0 -> 170768 bytes
+ results/figures/class_performance_comparison.png   | Bin 0 -> 138320 bytes
+ results/figures/classification_error_analysis.png  | Bin 0 -> 150247 bytes
+ results/figures/generalization_gap_analysis.png    | Bin 0 -> 158801 bytes
+ results/figures/model_stability_analysis.png       | Bin 0 -> 137684 bytes
+ results/figures/performance_vs_runtime.png         | Bin 0 -> 135962 bytes
+ results/figures/runtime_comparison.png             | Bin 0 -> 112527 bytes
+ results/tables/baseline_improvement_results.csv    |   6 +
+ results/tables/class_performance_analysis.csv      |   6 +
+ results/tables/classification_error_analysis.csv   |   6 +
+ results/tables/combined_experimental_results.csv   |   6 +
+ results/tables/experimental_summary.csv            |   6 +
+ results/tables/generalization_analysis.csv         |   6 +
+ results/tables/model_ranking.csv                   |   6 +
+ results/tables/model_stability_results.csv         |   6 +
+ results/tables/runtime_analysis.csv                |   6 +
+ 17 files changed, 676 insertions(+)
+
+commit 3ff518c06599ff020a4fb53b678f2149a22fcd35
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-01 13:07:39 +0300
+
+    Complete model evaluation and experimental analysis
+
+ notebooks/04_model_evaluation.ipynb         | 1831 +++++++++++++++++++++++++++
+ results/figures/confusion_matrices.png      |  Bin 0 -> 366789 bytes
+ results/figures/cv_vs_test_comparison.png   |  Bin 0 -> 132851 bytes
+ results/figures/precision_recall_curves.png |  Bin 0 -> 357781 bytes
+ results/figures/roc_curve_comparison.png    |  Bin 0 -> 354156 bytes
+ results/figures/test_model_comparison.png   |  Bin 0 -> 201317 bytes
+ results/tables/classification_reports.csv   |   21 +
+ results/tables/confusion_matrix_results.csv |    6 +
+ results/tables/cv_vs_test_results.csv       |    6 +
+ results/tables/test_model_results.csv       |    6 +
+ 10 files changed, 1870 insertions(+)
+
+commit 4333f5f71922d688fc1ee57cdc7f7b016a3995f3
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-11-29 20:28:23 +0300
+
+    Add baseline classification notebook
+
+ notebooks/03_baseline_models.ipynb | 2960 ++++++++++++++++++++++++++++++++++++
+ 1 file changed, 2960 insertions(+)
+
+commit 3f1df8a8065fee6f50f52b28cd5dce51214b909f
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-11-29 20:25:53 +0300
+
+    Train baseline classification models
+
+ .gitignore                                       |   3 ++-
+ notebooks/01_dataset_exploration.ipynb           |  11 +++++------
+ results/figures/baseline_f1_comparison.png       | Bin 0 -> 116239 bytes
+ results/figures/baseline_model_comparison.png    | Bin 0 -> 191584 bytes
+ results/figures/baseline_performance_heatmap.png | Bin 0 -> 229628 bytes
+ results/tables/baseline_model_results.csv        |   6 ++++++
+ results/tables/best_baseline_model.csv           |   2 ++
+ 7 files changed, 15 insertions(+), 7 deletions(-)
+
+commit a422b478ceb4fdd2c2e6bbcddfac8ed40922aa9f
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-11-28 13:49:45 +0300
+
+    Complete data preprocessing pipeline
+
+ notebooks/02_data_preprocessing.ipynb            | 5869 ++++++++++++++++++++++
+ results/tables/preprocessing_summary.csv         |   12 +
+ results/tables/train_test_class_distribution.csv |    3 +
+ 3 files changed, 5884 insertions(+)
+
+commit af28d8cbb448f9e30f58138217e546244e8efef2
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-11-28 13:36:03 +0300
+
+    Complete exploratory data analysis and save EDA results
+
+ data/raw/online_shoppers_intention.csv    | 12331 ++++++++++++++++++++++++++++
+ notebooks/01_dataset_exploration.ipynb    |  3641 ++++++++
+ results/figures/class_distribution.png    |   Bin 0 -> 66167 bytes
+ results/figures/correlation_heatmap.png   |   Bin 0 -> 541865 bytes
+ results/figures/monthly_purchase_rate.png |   Bin 0 -> 146804 bytes
+ results/tables/class_distribution.csv     |     3 +
+ results/tables/column_summary.csv         |    19 +
+ results/tables/correlation_matrix.csv     |    12 +
+ results/tables/eda_summary.csv            |    10 +
+ results/tables/missing_values.csv         |    19 +
+ results/tables/monthly_analysis.csv       |    11 +
+ results/tables/outlier_analysis.csv       |    11 +
+ results/tables/target_comparison.csv      |    11 +
+ results/tables/traffic_analysis.csv       |    21 +
+ results/tables/visitor_purchase_rate.csv  |     4 +
+ results/tables/weekend_analysis.csv       |     3 +
+ 16 files changed, 16096 insertions(+)
+
+commit a951a63e6fca9a2fbb66b9c644db6382d049ea82
+Merge: e10aef0 1a5b750
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-11-28 00:58:18 +0300
+
+    Merge remote repository and resolve README conflict
+
+commit e10aef0c96169558da35a9e015e8a0048e72126f
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-11-28 00:41:59 +0300
+
+    Initialize DM-03 Data Mining project
+
+ .gitignore       |   7 ++++
+ README.md        |  50 ++++++++++++++++++++++++
+ requirements.txt | 114 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 171 insertions(+)
+
+commit 1a5b7505269f2f67485525d814f499467115371e
+Author: Şeymanur Karakurt <152655675+seymakrkrt3334@users.noreply.github.com>
+Date:   2026-11-27 00:34:09 +0300
+
+    Initial commit
+
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)

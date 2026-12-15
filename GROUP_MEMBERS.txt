@@ -1,0 +1,13 @@
+CENG424 – Data Mining / DM-03
+Group member and contribution record (draft; verify before submission)
+
+Full name: Şeymanur Karakurt
+Student ID: 221504002
+
+Responsibilities to confirm against actual individual work:
+- Dataset acquisition, exploratory analysis and preprocessing.
+- Baseline model training, evaluation and experimental comparisons.
+- Class imbalance, optimization, missing attributes, feature importance and reliability experiments.
+- Reviewing and interpreting experimental outputs, maintaining the repository and preparing the technical report and submission.
+
+Confirm that this is an individual project. If other members contributed, add their full names, IDs and specific tasks; revise the responsibilities above to reflect actual contributions. Do not claim work not performed. Follow the course policy for disclosure of any assistance used.
