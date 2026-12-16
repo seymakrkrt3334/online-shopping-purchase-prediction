@@ -1,13 +1,20 @@
-CENG424 – Data Mining / DM-03
-Group member and contribution record (draft; verify before submission)
+CENG424 – Data Mining
+Project Code: DM-03
+Project Member and Contributions
 
-Full name: Şeymanur Karakurt
+Full Name: Şeymanur Karakurt
 Student ID: 221504002
+Project Type: Individual Project
 
-Responsibilities to confirm against actual individual work:
-- Dataset acquisition, exploratory analysis and preprocessing.
-- Baseline model training, evaluation and experimental comparisons.
-- Class imbalance, optimization, missing attributes, feature importance and reliability experiments.
-- Reviewing and interpreting experimental outputs, maintaining the repository and preparing the technical report and submission.
+Responsibilities and Contributions:
 
-Confirm that this is an individual project. If other members contributed, add their full names, IDs and specific tasks; revise the responsibilities above to reflect actual contributions. Do not claim work not performed. Follow the course policy for disclosure of any assistance used.
+- Dataset exploration and preprocessing.
+- Baseline classifier implementation and evaluation.
+- Class imbalance analysis.
+- Hyperparameter optimization.
+- Missing attribute experiments.
+- Feature importance and feature removal analysis.
+- Prediction reliability and threshold analysis.
+- Experimental result interpretation.
+- GitHub repository management.
+- Technical report preparation and project documentation.

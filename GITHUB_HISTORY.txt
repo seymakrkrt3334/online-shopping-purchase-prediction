@@ -1,3 +1,30 @@
+commit 9596f8eb60652f212edea16377a9915048bd740e
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 12:35:36 +0300
+
+    Finalize feature importance notebook and execution logs
+
+ notebooks/10_feature_importance.ipynb              | 46 +++++++++++-----------
+ .../feature_importance_execution_logs.csv          |  2 +-
+ .../feature_masking_execution_logs.csv             |  2 +-
+ .../feature_removal_execution_logs.csv             |  2 +-
+ 4 files changed, 26 insertions(+), 26 deletions(-)
+
+commit f08413fb096f886a4560292248e1938e7b536168
+Author: Şeymanur Karakurt <github-e-postan@ornek.com>
+Date:   2026-12-15 12:34:09 +0300
+
+    Complete final project documentation
+
+ DATASET_SOURCE.md         |  31 +++
+ DEVELOPMENT_HISTORY.md    |  47 +++++
+ GITHUB_HISTORY.txt        | 478 ++++++++++++++++++++++++++++++++++++++++++++++
+ GROUP_MEMBERS.txt         |  13 ++
+ README.md                 | 106 ++++++----
+ requirements.txt          | 120 +-----------
+ requirements_original.txt | 114 +++++++++++
+ 7 files changed, 764 insertions(+), 145 deletions(-)
+
 commit 9d0f6c31d6b55f599428d4f2a657286d812707d4
 Author: Şeymanur Karakurt <github-e-postan@ornek.com>
 Date:   2026-12-15 02:39:53 +0300
